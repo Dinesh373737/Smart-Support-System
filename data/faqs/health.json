@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "domain": "health",
+    "question": "What should I do if I have a high fever?",
+    "answer": "If you have a high fever, stay hydrated, rest well, and monitor your temperature. If the fever persists for more than two days or worsens, seek medical attention.",
+    "urgency": "medium"
+  },
+  {
+    "id": 2,
+    "domain": "health",
+    "question": "When should I seek immediate medical help?",
+    "answer": "You should seek immediate medical help if you experience chest pain, difficulty breathing, severe bleeding, sudden weakness, or loss of consciousness.",
+    "urgency": "high"
+  },
+  {
+    "id": 3,
+    "domain": "health",
+    "question": "What are the basic first aid steps for a minor cut?",
+    "answer": "Clean the wound with water, apply gentle pressure to stop bleeding, disinfect it, and cover it with a clean bandage.",
+    "urgency": "low"
+  },
+  {
+    "id": 4,
+    "domain": "health",
+    "question": "What should I do if I feel dizzy or faint?",
+    "answer": "Sit or lie down immediately, drink water, and avoid sudden movements. If dizziness continues or occurs frequently, consult a healthcare professional.",
+    "urgency": "medium"
+  },
+  {
+    "id": 5,
+    "domain": "health",
+    "question": "How should I respond to a burn injury?",
+    "answer": "Cool the burn under running water for several minutes, avoid applying ice or home remedies, and cover it with a clean cloth. Seek medical help for severe burns.",
+    "urgency": "high"
+  },
+  {
+    "id": 6,
+    "domain": "health",
+    "question": "What precautions should I take to prevent infections?",
+    "answer": "Wash your hands regularly, maintain personal hygiene, avoid close contact with sick individuals, and follow recommended safety guidelines.",
+    "urgency": "low"
+  },
+  {
+    "id": 7,
+    "domain": "health",
+    "question": "What should I do if someone is choking?",
+    "answer": "Encourage the person to cough if possible. If they cannot breathe or speak, perform abdominal thrusts and seek emergency medical assistance immediately.",
+    "urgency": "high"
+  },
+  {
+    "id": 8,
+    "domain": "health",
+    "question": "How can I manage mild symptoms of cold or flu?",
+    "answer": "Rest adequately, drink warm fluids, and monitor your symptoms. If symptoms worsen or persist, seek medical advice.",
+    "urgency": "low"
+  },
+  {
+    "id": 9,
+    "domain": "health",
+    "question": "What should I do if I experience sudden severe headache?",
+    "answer": "A sudden and severe headache may require immediate medical evaluation, especially if accompanied by confusion, vomiting, or vision problems.",
+    "urgency": "high"
+  },
+  {
+    "id": 10,
+    "domain": "health",
+    "question": "What steps should I take during a medical emergency?",
+    "answer": "Stay calm, call emergency services immediately, provide basic first aid if trained, and follow instructions until help arrives.",
+    "urgency": "high"
+  },
+  {
+    "id": 11,
+    "domain": "health",
+    "question": "How can I reduce stress for better health?",
+    "answer": "Practice relaxation techniques, exercise regularly, maintain a balanced routine, and seek support when needed.",
+    "urgency": "low"
+  },
+  {
+    "id": 12,
+    "domain": "health",
+    "question": "What should I do if I have persistent stomach pain?",
+    "answer": "Avoid heavy meals, stay hydrated, and monitor the pain. If it continues or becomes severe, consult a healthcare professional.",
+    "urgency": "medium"
+  },
+  {
+    "id": 13,
+    "domain": "health",
+    "question": "How should I respond to a suspected allergic reaction?",
+    "answer": "Remove the allergen if possible and seek medical help immediately if symptoms include swelling, breathing difficulty, or dizziness.",
+    "urgency": "high"
+  },
+  {
+    "id": 14,
+    "domain": "health",
+    "question": "What are basic safety measures to follow during extreme weather conditions?",
+    "answer": "Stay indoors if advised, follow official safety guidelines, keep emergency supplies ready, and avoid unnecessary travel.",
+    "urgency": "medium"
+  },
+  {
+    "id": 15,
+    "domain": "health",
+    "question": "Why is maintaining hydration important for health?",
+    "answer": "Staying hydrated helps regulate body temperature, supports organ function, and prevents fatigue and dizziness.",
+    "urgency": "low"
+  }
+]

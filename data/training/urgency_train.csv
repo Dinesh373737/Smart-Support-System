@@ -1,0 +1,21 @@
+text,urgency
+I am unable to set or change my UPI PIN,high
+Not able to send or receive money,high
+I tried sending money but the transaction failed and my account was debited,high
+What should I do if my UPI account is hacked,high
+When should I seek immediate medical help,high
+What should I do if someone is choking,high
+My account has been locked due to multiple failed login attempts,high
+I did not receive the OTP while trying to log in,high
+What should I do if I have a high fever,medium
+The transaction shows successful but the receiver has not received the money,medium
+I am not able to log in even after entering my passcode,medium
+What should I do if I feel dizzy or faint,medium
+How can I block unknown money requests,medium
+What should I do if I forgot my account password,medium
+What are the basic first aid steps for a minor cut,low
+How can I reduce stress for better health,low
+What is UPI,low
+How do I use UPI,low
+Why is it important to keep my account credentials secure,low
+How can I update my personal profile information,low

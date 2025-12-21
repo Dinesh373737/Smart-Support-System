@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "domain": "payments",
+    "question": "I am not able to log in to the app even after entering my passcode. What should I do?",
+    "answer": "Ensure your phone has active network connectivity and flight mode is turned off. Verify that the passcode entered is correct. If you have forgotten your passcode, use the 'Forgot Passcode' option to reset it.",
+    "urgency": "medium"
+  },
+  {
+    "id": 2,
+    "domain": "payments",
+    "question": "What should I do if I receive an 'SMS sending failed' notification while registering my mobile number?",
+    "answer": "Check that your phone has network connectivity and sufficient balance to send SMS messages, as your telecom provider may charge an SMS fee.",
+    "urgency": "medium"
+  },
+  {
+    "id": 3,
+    "domain": "payments",
+    "question": "I am unable to see my bank while linking my account. What should I do?",
+    "answer": "If you receive an 'Unable to fetch account' notification, wait a few minutes and try again as the system may be offline. If the issue occurs with minor, joint, or unsupported account types, contact your bank.",
+    "urgency": "medium"
+  },
+  {
+    "id": 4,
+    "domain": "payments",
+    "question": "I am unable to add or change my bank account.",
+    "answer": "Log in to the app and navigate to the Bank Account section. Select the account you want and mark it as the default account.",
+    "urgency": "low"
+  },
+  {
+    "id": 5,
+    "domain": "payments",
+    "question": "I am unable to set or change my UPI PIN. What should I do?",
+    "answer": "You will need the last six digits and expiry date of your debit card to set the UPI PIN. If the OTP is not received, try resending it or wait and try again. Only debit cards linked to the account can be used.",
+    "urgency": "high"
+  },
+  {
+    "id": 6,
+    "domain": "payments",
+    "question": "I am not able to send or receive money.",
+    "answer": "Ensure you have not exceeded the daily transaction limit. Verify that the UPI ID and UPI PIN entered are correct.",
+    "urgency": "high"
+  },
+  {
+    "id": 7,
+    "domain": "payments",
+    "question": "The transaction shows successful but the receiver has not received the money. What should I do?",
+    "answer": "Check whether the correct beneficiary details were entered. If the transaction status is pending, wait for two working days and recheck. If the issue persists, contact customer support.",
+    "urgency": "medium"
+  },
+  {
+    "id": 8,
+    "domain": "payments",
+    "question": "How can I block unknown money requests?",
+    "answer": "You can mark the request as spam by selecting the spam option next to the request. You may also block the sender to prevent future requests.",
+    "urgency": "medium"
+  },
+  {
+    "id": 9,
+    "domain": "payments",
+    "question": "I tried sending money but the transaction failed and my account was debited. What should I do?",
+    "answer": "The transaction may have failed due to a system error. The amount will be held by your bank. Use your transaction ID as a reference and contact your bank for further assistance.",
+    "urgency": "high"
+  },
+  {
+    "id": 10,
+    "domain": "payments",
+    "question": "I sent money to the wrong receiver. Can the transaction be reversed?",
+    "answer": "Transactions cannot be reversed once completed. You may request the receiver to refund the amount. In case of a failed transaction, report the issue through the app to initiate a reversal within the specified time.",
+    "urgency": "high"
+  },
+  {
+    "id": 11,
+    "domain": "payments",
+    "question": "What should I do if I have exceeded the number of login attempts by entering the wrong UPI PIN?",
+    "answer": "You will need to wait for 24 hours before you can attempt transactions again.",
+    "urgency": "medium"
+  },
+  {
+    "id": 12,
+    "domain": "payments",
+    "question": "What is UPI?",
+    "answer": "UPI enables instant bank-to-bank money transfers using a mobile number, UPI ID, or QR code.",
+    "urgency": "low"
+  },
+  {
+    "id": 13,
+    "domain": "payments",
+    "question": "How do I use UPI?",
+    "answer": "Install a UPI app, register with your mobile number, link your bank account, and create a UPI PIN to start using the service.",
+    "urgency": "low"
+  },
+  {
+    "id": 14,
+    "domain": "payments",
+    "question": "What should I do if I forgot my UPI PIN or want to change it?",
+    "answer": "Open your UPI app, go to linked accounts, select your bank account, choose the forgot or change PIN option, and follow the on-screen instructions.",
+    "urgency": "medium"
+  },
+  {
+    "id": 15,
+    "domain": "payments",
+    "question": "What should I do if my UPI account is hacked?",
+    "answer": "Immediately block or deactivate your UPI app, report unauthorised transactions, inform your bank, and file a complaint if advised.",
+    "urgency": "high"
+  }
+]

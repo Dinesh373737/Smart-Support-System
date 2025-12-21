@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Support Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <h1>Smart Support Assistant</h1>
+    <p class="subtitle">
+      Deadline-aware customer support powered by ML & LLMs
+    </p>
+
+    <div class="card">
+      <textarea 
+        id="query"
+        placeholder="Type your support query here..."
+      ></textarea>
+
+      <button onclick="sendQuery()">Submit Query</button>
+    </div>
+
+    <div id="response-card" class="response hidden">
+      <h3>System Response</h3>
+
+      <div class="meta">
+        <span id="domain"></span>
+        <span id="urgency"></span>
+      </div>
+
+      <p id="answer"></p>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "domain": "account",
+    "question": "I forgot my account password. What should I do?",
+    "answer": "Use the 'Forgot Password' option on the login screen and follow the instructions to reset your password using your registered contact details.",
+    "urgency": "medium"
+  },
+  {
+    "id": 2,
+    "domain": "account",
+    "question": "I am unable to log in even after entering the correct password. What could be the issue?",
+    "answer": "Check your internet connection and ensure caps lock is off. If the issue persists, try resetting your password.",
+    "urgency": "medium"
+  },
+  {
+    "id": 3,
+    "domain": "account",
+    "question": "My account has been locked due to multiple failed login attempts. What should I do?",
+    "answer": "Wait for the lockout period to end or use the account recovery option to regain access.",
+    "urgency": "high"
+  },
+  {
+    "id": 4,
+    "domain": "account",
+    "question": "I did not receive the OTP while trying to log in. What should I do?",
+    "answer": "Ensure your phone has network connectivity and try resending the OTP. If the issue continues, wait a few minutes and try again.",
+    "urgency": "high"
+  },
+  {
+    "id": 5,
+    "domain": "account",
+    "question": "How can I change my registered mobile number or email address?",
+    "answer": "Log in to your account settings and update your contact details after verifying your identity.",
+    "urgency": "low"
+  },
+  {
+    "id": 6,
+    "domain": "account",
+    "question": "I suspect unauthorized access to my account. What should I do?",
+    "answer": "Immediately change your password, enable additional security features if available, and contact customer support.",
+    "urgency": "high"
+  },
+  {
+    "id": 7,
+    "domain": "account",
+    "question": "How do I enable two-factor authentication for my account?",
+    "answer": "Go to the security settings in your account and follow the steps to enable two-factor authentication.",
+    "urgency": "low"
+  },
+  {
+    "id": 8,
+    "domain": "account",
+    "question": "What should I do if my account gets temporarily disabled?",
+    "answer": "Review any notifications sent to you and follow the provided steps to restore access or contact support for assistance.",
+    "urgency": "medium"
+  },
+  {
+    "id": 9,
+    "domain": "account",
+    "question": "How can I recover my account if I no longer have access to my registered mobile number?",
+    "answer": "Use the account recovery process and provide alternative verification details as requested.",
+    "urgency": "high"
+  },
+  {
+    "id": 10,
+    "domain": "account",
+    "question": "Why am I being logged out automatically from my account?",
+    "answer": "Automatic logout may occur due to inactivity or security reasons. Ensure you save your work and log in again if needed.",
+    "urgency": "low"
+  },
+  {
+    "id": 11,
+    "domain": "account",
+    "question": "How can I update my personal profile information?",
+    "answer": "Log in to your account and navigate to the profile section to update your personal information.",
+    "urgency": "low"
+  },
+  {
+    "id": 12,
+    "domain": "account",
+    "question": "What should I do if my account verification fails?",
+    "answer": "Double-check the information provided and retry the verification process. If the problem persists, contact support.",
+    "urgency": "medium"
+  },
+  {
+    "id": 13,
+    "domain": "account",
+    "question": "How do I log out from all devices?",
+    "answer": "Use the security settings option to log out from all active sessions associated with your account.",
+    "urgency": "medium"
+  },
+  {
+    "id": 14,
+    "domain": "account",
+    "question": "What should I do if my account was suspended due to suspicious activity?",
+    "answer": "Follow the instructions provided in the suspension notice and complete the verification process to restore access.",
+    "urgency": "high"
+  },
+  {
+    "id": 15,
+    "domain": "account",
+    "question": "Why is it important to keep my account credentials secure?",
+    "answer": "Keeping your credentials secure helps prevent unauthorized access, protects your data, and ensures account safety.",
+    "urgency": "low"
+  }
+]
