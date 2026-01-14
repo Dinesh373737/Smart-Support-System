@@ -103,5 +103,139 @@
     "question": "What should I do if my UPI account is hacked?",
     "answer": "Immediately block or deactivate your UPI app, report unauthorised transactions, inform your bank, and file a complaint if advised.",
     "urgency": "high"
+  },
+  {
+    "id": 16,
+    "domain": "payments",
+    "question": "My money was deducted but the transaction failed. What should I do?",
+    "answer": "If your money was deducted but the transaction failed, the amount is usually reversed by your bank within a few working days. You can also contact your bank with the transaction ID for assistance.",
+    "urgency": "high"
+  },
+  {
+    "id": 17,
+    "domain": "payments",
+    "question": "I was charged twice for the same transaction.",
+    "answer": "If you were charged twice, one of the transactions should be reversed automatically. If not, contact your bank with the transaction details.",
+    "urgency": "high"
+  },
+  {
+    "id": 18,
+    "domain": "payments",
+    "question": "I suspect unauthorized activity on my account.",
+    "answer": "If you suspect unauthorized activity, block your account immediately and contact your bank to secure your funds and investigate the issue.",
+    "urgency": "high"
+  },
+  {
+    "id": 19,
+    "domain": "payments",
+    "question": "My account was debited but the receiver did not get the money.",
+    "answer": "If your account was debited but the receiver did not get the money, the amount will either be reversed or credited within a few working days.",
+    "urgency": "high"
+  },
+  {
+    "id": 20,
+    "domain": "payments",
+    "question": "I forgot my payment PIN. How can I reset it?",
+    "answer": "You can reset your payment PIN by verifying your debit card details and completing the OTP verification process.",
+    "urgency": "medium"
+  },
+  {
+    "id": 21,
+    "domain": "payments",
+    "question": "My transaction is stuck in pending status.",
+    "answer": "Pending transactions are usually resolved within a few working days. If the issue continues, contact your bank.",
+    "urgency": "medium"
+  },
+  {
+    "id": 22,
+    "domain": "payments",
+    "question": "I am unable to link my bank account.",
+    "answer": "Bank account linking issues may occur due to server or verification errors. Try again later or contact your bank.",
+    "urgency": "medium"
+  },
+  {
+    "id": 23,
+    "domain": "payments",
+    "question": "I am not receiving OTPs for verification.",
+    "answer": "Make sure your mobile number has network coverage and sufficient balance to receive OTPs.",
+    "urgency": "medium"
+  },
+  {
+    "id": 24,
+    "domain": "payments",
+    "question": "How do I change my payment PIN?",
+    "answer": "You can change your payment PIN by verifying your debit card and completing the OTP process.",
+    "urgency": "medium"
+  },
+  {
+    "id": 25,
+    "domain": "payments",
+    "question": "What is a digital payment system?",
+    "answer": "A digital payment system allows users to transfer money electronically using mobile apps, bank accounts, or cards.",
+    "urgency": "low"
+  },
+  {
+    "id": 26,
+    "domain": "payments",
+    "question": "How does online payment work?",
+    "answer": "Online payments work by securely transferring money from your bank account to the recipient through a digital platform.",
+    "urgency": "low"
+  },
+  {
+    "id": 27,
+    "domain": "payments",
+    "question": "What are the benefits of online payments?",
+    "answer": "Online payments are fast, convenient, and allow you to make transactions anytime and anywhere.",
+    "urgency": "low"
+  },
+  {
+    "id": 28,
+    "domain": "payments",
+    "question": "How can I check my transaction history?",
+    "answer": "You can view your transaction history in your payment app or bank statement.",
+    "urgency": "low"
+  },
+  {
+    "id": 29,
+    "domain": "payments",
+    "question": "What should I do if my payment app is not working?",
+    "answer": "Try restarting the app or checking your internet connection. If the issue continues, contact customer support.",
+    "urgency": "medium"
+  },
+  {
+    "id": 30,
+    "domain": "payments",
+    "question": "Can I cancel a payment after sending it?",
+    "answer": "Once a payment is sent, it usually cannot be canceled unless the recipient agrees to refund it.",
+    "urgency": "high"
+  },
+  {
+    "id": 31,
+    "domain": "payments",
+    "question": "Why was my payment declined?",
+    "answer": "Payments may be declined due to insufficient balance, incorrect details, or bank restrictions.",
+    "urgency": "medium"
+  },
+  {
+    "id": 32,
+    "domain": "payments",
+    "question": "How long does a refund take?",
+    "answer": "Refunds usually take a few working days depending on your bank and the payment method used.",
+    "urgency": "medium"
+  },
+  {
+    "id": 33,
+    "domain": "payments",
+    "question": "What should I do if I entered the wrong recipient?",
+    "answer": "If you sent money to the wrong recipient, you can request them to return it or contact your bank.",
+    "urgency": "high"
+  },
+  {
+    "id": 34,
+    "domain": "payments",
+    "question": "Is online payment safe?",
+    "answer": "Online payments are secure when you use trusted apps and do not share your PIN or OTP.",
+    "urgency": "low"
   }
+  
 ]

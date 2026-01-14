@@ -1,9 +1,6 @@
-import time
-
 from retrieval.faq_retriever import retrieve_faq
-from scheduler.heap_scheduler import JobScheduler
+from scheduler.priority_queue import PriorityQueueScheduler
 from llm.llm_generator import llm_generate, llm_generate_with_faq
-
 import joblib
 
 # -------------------------------
@@ -13,16 +10,28 @@ domain_model = joblib.load("models/domain_classifier.pkl")
 urgency_model = joblib.load("models/urgency_classifier.pkl")
 
 # -------------------------------
-# Initialize scheduler (min-heap)
+# Initialize scheduler (max-heap priority queue)
 # -------------------------------
-scheduler = JobScheduler()
+scheduler = PriorityQueueScheduler()
 
 # -------------------------------
-# Thresholds
+# FAQ thresholds
 # -------------------------------
 FAQ_STRONG_THRESHOLD = 0.75
 FAQ_WEAK_THRESHOLD = 0.6
 
+# -------------------------------
+# Priority mapping
+# -------------------------------
+PRIORITY_MAP = {
+    "high": 3,
+    "medium": 2,
+    "low": 1
+}
+
+# -------------------------------
+# Rule-based overrides
+# -------------------------------
 def rule_based_domain_override(query: str):
     q = query.lower()
 
@@ -43,13 +52,21 @@ def rule_based_urgency_override(query: str):
         "hacked", "fraud", "lost money", "blocked"
     ]
 
+    medium_keywords = [
+        "pending", "unable", "not able", "failed",
+        "error", "forgot pin", "reset pin", "otp"
+    ]
+
     low_keywords = [
-        "what is", "how does", "explain",
-        "benefits", "information", "guide"
+        "what is", "how does", "how to",
+        "benefits", "explain", "information", "guide"
     ]
 
     if any(k in q for k in high_keywords):
         return "high"
+
+    if any(k in q for k in medium_keywords):
+        return "medium"
 
     if any(k in q for k in low_keywords):
         return "low"
@@ -57,52 +74,27 @@ def rule_based_urgency_override(query: str):
     return None
 
 
+# -------------------------------
+# Main pipeline
+# -------------------------------
 def process_user_query(query: str) -> dict:
-    """
-    Full pipeline:
-    - Domain classification
-    - Urgency classification
-    - FAQ retrieval
-    - LLM / FAQ response generation
-    - Deadline-aware scheduling
-    """
 
-    # -------------------------------
-    # Step 1: Classify domain & urgency
-    # -------------------------------
+    # ---- Domain classification ----
     domain_override = rule_based_domain_override(query)
     domain = domain_override if domain_override else domain_model.predict([query])[0]
 
-    # --- Urgency classification ---
+    # ---- Urgency classification ----
     urgency_override = rule_based_urgency_override(query)
     urgency = urgency_override if urgency_override else urgency_model.predict([query])[0]
 
-    # -------------------------------
-    # Step 2: Deadline assignment
-    # -------------------------------
-    now = time.time()
-
-    if urgency == "high":
-        deadline = now + 2        # very fast
-    elif urgency == "medium":
-        deadline = now + 5
-    else:
-        deadline = now + 8        # deprioritized
-
-    # -------------------------------
-    # Step 3: Retrieve FAQ
-    # -------------------------------
+    # ---- FAQ retrieval ----
     faq, score = retrieve_faq(query, domain)
 
-    # -------------------------------
-    # Step 4: Response generation logic
-    # -------------------------------
+    # ---- Response generation ----
     if faq and score >= FAQ_STRONG_THRESHOLD:
-        # High confidence FAQ → instant
         response = faq["answer"]
 
     elif faq and score >= FAQ_WEAK_THRESHOLD:
-        # Medium confidence FAQ → grounded LLM
         response = llm_generate_with_faq(
             query=query,
             faq_answer=faq["answer"],
@@ -110,48 +102,25 @@ def process_user_query(query: str) -> dict:
         )
 
     else:
-        # No FAQ → urgency-based LLM behavior
         if urgency == "high":
-            response = llm_generate(
-                query=query,
-                max_words=40,
-                concise=True
-            )
-
+            response = llm_generate(query, max_words=40, concise=True)
         elif urgency == "medium":
-            response = llm_generate(
-                query=query,
-                max_words=70,
-                concise=True
-            )
-
+            response = llm_generate(query, max_words=70, concise=True)
         else:
-            # Low urgency → slower + more detailed
-            time.sleep(0.4)  # intentional deprioritization
-            response = llm_generate(
-                query=query,
-                max_words=120,
-                concise=False
-            )
+            response = llm_generate(query, max_words=120, concise=False)
 
-    # -------------------------------
-    # Step 5: Push job to scheduler
-    # -------------------------------
+    # ---- Priority queue insertion ----
     job = {
         "query": query,
         "domain": domain,
         "urgency": urgency,
-        "deadline": deadline,
+        "priority": PRIORITY_MAP[urgency],
         "response": response
     }
 
     scheduler.add_job(job)
-
     return job
 
 
 def serve_next_job():
-    """
-    Pop the next job based on earliest deadline first (EDF).
-    """
     return scheduler.get_next_job()

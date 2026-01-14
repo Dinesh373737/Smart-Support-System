@@ -103,5 +103,110 @@
     "question": "Why is it important to keep my account credentials secure?",
     "answer": "Keeping your credentials secure helps prevent unauthorized access, protects your data, and ensures account safety.",
     "urgency": "low"
+  },
+  {
+    "id": 16,
+    "domain": "accounts",
+    "question": "Someone accessed my account without my permission. What should I do?",
+    "answer": "Immediately change your password and contact customer support to secure your account.",
+    "urgency": "high"
+  },
+  {
+    "id": 17,
+    "domain": "accounts",
+    "question": "My account is locked due to too many failed login attempts.",
+    "answer": "You may need to wait or reset your password to unlock your account.",
+    "urgency": "high"
+  },
+  {
+    "id": 18,
+    "domain": "accounts",
+    "question": "I think my account has been hacked.",
+    "answer": "Reset your password immediately and inform support to protect your account.",
+    "urgency": "high"
+  },
+  {
+    "id": 19,
+    "domain": "accounts",
+    "question": "I am unable to access my account even with the correct password.",
+    "answer": "Try resetting your password or contact support if the problem continues.",
+    "urgency": "medium"
+  },
+  {
+    "id": 20,
+    "domain": "accounts",
+    "question": "I forgot my account password.",
+    "answer": "Use the 'Forgot Password' option to reset your password.",
+    "urgency": "medium"
+  },
+  {
+    "id": 21,
+    "domain": "accounts",
+    "question": "I am not receiving OTPs for login verification.",
+    "answer": "Check your network connection and ensure your registered number is active.",
+    "urgency": "medium"
+  },
+  {
+    "id": 22,
+    "domain": "accounts",
+    "question": "How do I change my registered email?",
+    "answer": "Go to account settings and update your email address.",
+    "urgency": "medium"
+  },
+  {
+    "id": 23,
+    "domain": "accounts",
+    "question": "How do I update my phone number?",
+    "answer": "You can update your phone number from your account profile settings.",
+    "urgency": "medium"
+  },
+  {
+    "id": 24,
+    "domain": "accounts",
+    "question": "What is two-factor authentication?",
+    "answer": "Two-factor authentication adds an extra layer of security to your account.",
+    "urgency": "low"
+  },
+  {
+    "id": 25,
+    "domain": "accounts",
+    "question": "How can I make my account more secure?",
+    "answer": "Use strong passwords and enable two-factor authentication.",
+    "urgency": "low"
+  },
+  {
+    "id": 26,
+    "domain": "accounts",
+    "question": "How do I log out from all devices?",
+    "answer": "Use the security settings in your account to log out from all sessions.",
+    "urgency": "low"
+  },
+  {
+    "id": 27,
+    "domain": "accounts",
+    "question": "How do I delete my account?",
+    "answer": "Account deletion options are available in account settings.",
+    "urgency": "low"
+  },
+  {
+    "id": 28,
+    "domain": "accounts",
+    "question": "How do I change my username?",
+    "answer": "Username changes can be done from your account profile settings.",
+    "urgency": "low"
+  },
+  {
+    "id": 29,
+    "domain": "accounts",
+    "question": "Why was my account temporarily suspended?",
+    "answer": "Accounts may be suspended due to policy violations or suspicious activity.",
+    "urgency": "medium"
+  },
+  {
+    "id": 30,
+    "domain": "accounts",
+    "question": "How do I verify my account?",
+    "answer": "Follow the verification steps sent to your email or phone number.",
+    "urgency": "low"
   }
 ]

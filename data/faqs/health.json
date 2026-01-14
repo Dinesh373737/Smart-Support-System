@@ -103,5 +103,111 @@
     "question": "Why is maintaining hydration important for health?",
     "answer": "Staying hydrated helps regulate body temperature, supports organ function, and prevents fatigue and dizziness.",
     "urgency": "low"
+  },
+  {
+    "id": 16,
+    "domain": "health",
+    "question": "I am having severe chest pain and difficulty breathing. What should I do?",
+    "answer": "This may be a medical emergency. Seek immediate medical attention or call emergency services right away.",
+    "urgency": "high"
+  },
+  {
+    "id": 17,
+    "domain": "health",
+    "question": "I feel dizzy and faint suddenly. Is this serious?",
+    "answer": "Sudden dizziness and fainting can be serious. It is advised to seek medical help immediately.",
+    "urgency": "high"
+  },
+  {
+    "id": 18,
+    "domain": "health",
+    "question": "I accidentally took the wrong medication. What should I do?",
+    "answer": "Contact a doctor or poison control immediately and provide them with details of the medication taken.",
+    "urgency": "high"
+  },
+  {
+    "id": 19,
+    "domain": "health",
+    "question": "I have a high fever that is not reducing.",
+    "answer": "A persistent high fever should be evaluated by a healthcare professional as soon as possible.",
+    "urgency": "high"
+  },
+  {
+    "id": 20,
+    "domain": "health",
+    "question": "I have a deep cut that is bleeding heavily.",
+    "answer": "Apply pressure to stop the bleeding and seek immediate medical help.",
+    "urgency": "high"
+  },
+  {
+    "id": 21,
+    "domain": "health",
+    "question": "I have a mild headache that won’t go away.",
+    "answer": "Try resting and drinking water. If it continues for a long time, consult a doctor.",
+    "urgency": "medium"
+  },
+  {
+    "id": 22,
+    "domain": "health",
+    "question": "I have been feeling weak for a few days.",
+    "answer": "Weakness may be due to fatigue or illness. If it continues, consider consulting a doctor.",
+    "urgency": "medium"
+  },
+  {
+    "id": 23,
+    "domain": "health",
+    "question": "I have stomach pain and nausea.",
+    "answer": "Mild stomach pain and nausea may resolve on their own, but if symptoms worsen, seek medical advice.",
+    "urgency": "medium"
+  },
+  {
+    "id": 24,
+    "domain": "health",
+    "question": "I have a sore throat and mild fever.",
+    "answer": "These symptoms may be due to a viral infection. Rest and fluids are recommended.",
+    "urgency": "medium"
+  },
+  {
+    "id": 25,
+    "domain": "health",
+    "question": "I feel anxious and stressed all the time.",
+    "answer": "Try relaxation techniques or speak to a mental health professional if symptoms persist.",
+    "urgency": "medium"
+  },
+  {
+    "id": 26,
+    "domain": "health",
+    "question": "What is a balanced diet?",
+    "answer": "A balanced diet includes a variety of foods such as fruits, vegetables, proteins, and whole grains.",
+    "urgency": "low"
+  },
+  {
+    "id": 27,
+    "domain": "health",
+    "question": "How much water should I drink daily?",
+    "answer": "Most people should drink about 2–3 liters of water daily, depending on activity level.",
+    "urgency": "low"
+  },
+  {
+    "id": 28,
+    "domain": "health",
+    "question": "What are the benefits of regular exercise?",
+    "answer": "Regular exercise improves heart health, strength, and mental well-being.",
+    "urgency": "low"
+  },
+  {
+    "id": 29,
+    "domain": "health",
+    "question": "Why is sleep important?",
+    "answer": "Sleep helps your body recover, boosts immunity, and improves mental health.",
+    "urgency": "low"
+  },
+  {
+    "id": 30,
+    "domain": "health",
+    "question": "How can I improve my immunity?",
+    "answer": "A healthy diet, regular exercise, good sleep, and hydration help improve immunity.",
+    "urgency": "low"
   }
+  
 ]
