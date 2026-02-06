@@ -124,3 +124,13 @@ def process_user_query(query: str) -> dict:
 
 def serve_next_job():
     return scheduler.get_next_job()
+
+
+def get_scheduler_statistics():
+    """Get current statistics from the scheduler"""
+    return scheduler.get_statistics()
+
+
+def reset_scheduler_statistics():
+    """Reset scheduler statistics"""
+    scheduler.reset_statistics()
