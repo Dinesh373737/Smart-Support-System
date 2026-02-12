@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Analysis - Customer Support System</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1>📊 Performance Analysis</h1>
+            <p class="subtitle">
+                Comparing FIFO Queue, Sorted List, and Max Heap algorithms
+            </p>
+        </header>
+
+        <!-- Back Button -->
+        <div class="action-buttons">
+            <button class="btn-secondary" onclick="navigateToHome()">
+                <span class="btn-icon">⬅️</span>
+                Back to Dashboard
+            </button>
+        </div>
+
+        <!-- Summary Info -->
+        <div class="summary-card glass-card">
+            <h3>📋 Analysis Summary</h3>
+            <div class="summary-grid">
+                <div class="summary-item">
+                    <span class="summary-label">Test Queries:</span>
+                    <span class="summary-value" id="test-queries">0</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">User Queries:</span>
+                    <span class="summary-value" id="user-queries">0</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Total Analyzed:</span>
+                    <span class="summary-value" id="total-analyzed">0</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Graph 1: Processing Time Comparison -->
+        <div class="graph-container glass-card">
+            <h3>⚡ Graph 1: Queries vs Processing Time</h3>
+            <p class="graph-description">
+                Compares the total processing time for all three algorithms.
+                Lower is better. Max Heap should show superior performance.
+            </p>
+            <div class="chart-wrapper">
+                <canvas id="processingTimeChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Graph 2: Waiting Time by Urgency -->
+        <div class="graph-container glass-card">
+            <h3>⏱️ Graph 2: Average Waiting Time vs Urgency</h3>
+            <p class="graph-description">
+                Compares FIFO vs Max Heap for average waiting times by urgency level.
+                Max Heap should minimize waiting time for high-priority queries.
+            </p>
+            <div class="chart-wrapper">
+                <canvas id="waitingTimeChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Key Insights -->
+        <div class="insights-card glass-card">
+            <h3>💡 Key Insights</h3>
+            <ul class="insights-list">
+                <li>
+                    <strong>Max Heap Efficiency:</strong> The Max Heap priority queue provides O(log n) insertion and
+                    deletion,
+                    making it significantly faster than Sorted List's O(n) insertion.
+                </li>
+                <li>
+                    <strong>Priority-Based Fairness:</strong> Unlike FIFO, Max Heap ensures high-urgency queries are
+                    processed first,
+                    minimizing their waiting time.
+                </li>
+                <li>
+                    <strong>Scalability:</strong> As the number of queries increases, Max Heap maintains consistent
+                    performance
+                    while Sorted List degrades linearly.
+                </li>
+                <li>
+                    <strong>Real-World Application:</strong> This demonstrates why priority queues are essential for
+                    customer support,
+                    emergency response systems, and task scheduling.
+                </li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script src="/static/analysis.js"></script>
+</body>
+
+</html>

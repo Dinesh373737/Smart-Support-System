@@ -2,36 +2,114 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Smart Support Assistant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priority-Based Customer Support System</title>
   <link rel="stylesheet" href="/static/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
+  
   <div class="app-container">
-    <h1>Smart Support Assistant</h1>
-    <p class="subtitle">
-      Deadline-aware customer support powered by ML & LLMs
-    </p>
+    <!-- Header -->
+    <header class="header">
+      <h1>🎯 Priority-Based Customer Support</h1>
+      <p class="subtitle">
+        Intelligent query scheduling powered by Max Heap Priority Queue
+      </p>
+    </header>
 
-    <div class="card">
-      <textarea 
-        id="query"
-        placeholder="Type your support query here..."
-      ></textarea>
-
-      <button onclick="sendQuery()">Submit Query</button>
+    <!-- Main Action Buttons -->
+    <div class="action-buttons">
+      <button class="btn-primary" onclick="toggleQuerySection()">
+        <span class="btn-icon">📝</span>
+        Submit New Query
+      </button>
+      <button class="btn-secondary" onclick="navigateToAnalysis()">
+        <span class="btn-icon">📊</span>
+        View Performance Analysis
+      </button>
     </div>
 
-    <div id="response-card" class="response hidden">
-      <h3>System Response</h3>
-
-      <div class="meta">
-        <span id="domain"></span>
-        <span id="urgency"></span>
+    <!-- Query Input Section (Initially Hidden) -->
+    <div id="query-section" class="query-section hidden">
+      <div class="card glass-card">
+        <h3>Submit Your Query</h3>
+        <textarea 
+          id="query"
+          placeholder="Type your support query here... (e.g., 'My money was debited but transaction failed')"
+          rows="4"
+        ></textarea>
+        <button class="btn-submit" onclick="sendQuery()">
+          <span class="btn-icon">🚀</span>
+          Process Query
+        </button>
       </div>
 
-      <p id="answer"></p>
+      <!-- Response Card -->
+      <div id="response-card" class="response hidden">
+        <h3>✅ System Response</h3>
+        <div class="meta">
+          <span id="domain" class="badge"></span>
+          <span id="urgency" class="badge"></span>
+        </div>
+        <p id="answer" class="answer-text"></p>
+      </div>
     </div>
+
+    <!-- Statistics Dashboard -->
+    <div class="dashboard">
+      <h2 class="dashboard-title">📈 Real-Time Statistics Dashboard</h2>
+      
+      <div class="stats-grid">
+        <!-- Total Queries -->
+        <div class="stat-card glass-card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-content">
+            <h3>Total Queries</h3>
+            <p class="stat-value" id="total-queries">0</p>
+          </div>
+        </div>
+
+        <!-- High Urgency -->
+        <div class="stat-card glass-card urgency-high">
+          <div class="stat-icon">🔴</div>
+          <div class="stat-content">
+            <h3>High Urgency</h3>
+            <p class="stat-value" id="high-count">0</p>
+            <p class="stat-label">Avg Wait: <span id="high-wait">0.00s</span></p>
+          </div>
+        </div>
+
+        <!-- Medium Urgency -->
+        <div class="stat-card glass-card urgency-medium">
+          <div class="stat-icon">🟡</div>
+          <div class="stat-content">
+            <h3>Medium Urgency</h3>
+            <p class="stat-value" id="medium-count">0</p>
+            <p class="stat-label">Avg Wait: <span id="medium-wait">0.00s</span></p>
+          </div>
+        </div>
+
+        <!-- Low Urgency -->
+        <div class="stat-card glass-card urgency-low">
+          <div class="stat-icon">🟢</div>
+          <div class="stat-content">
+            <h3>Low Urgency</h3>
+            <p class="stat-value" id="low-count">0</p>
+            <p class="stat-label">Avg Wait: <span id="low-wait">0.00s</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Last Executed Queries -->
+      <div class="recent-queries glass-card">
+        <h3>🕒 Last 5 Executed Queries</h3>
+        <div id="recent-list" class="recent-list">
+          <p class="empty-state">No queries executed yet</p>
+        </div>
+      </div>
+    </div>
+
   </div>
 
   <script src="/static/script.js"></script>
