@@ -102,7 +102,7 @@ function renderProcessingTimeChart(graphData) {
                 x: {
                     title: {
                         display: true,
-                        text: 'Number of Queries',
+                        text: 'Query Number',
                         color: '#a0a0b0',
                         font: {
                             size: 13,
@@ -210,7 +210,7 @@ function renderWaitingTimeChart(graphData) {
                     displayColors: true,
                     callbacks: {
                         label: function (context) {
-                            return context.dataset.label + ': ' + context.parsed.y.toFixed(4) + ' s';
+                            return context.dataset.label + ': ' + context.parsed.y.toFixed(2) + ' ms';
                         }
                     }
                 }
@@ -240,7 +240,7 @@ function renderWaitingTimeChart(graphData) {
                 y: {
                     title: {
                         display: true,
-                        text: 'Average Waiting Time (seconds)',
+                        text: 'Average Waiting Time (ms)',
                         color: '#a0a0b0',
                         font: {
                             size: 13,
@@ -253,7 +253,7 @@ function renderWaitingTimeChart(graphData) {
                             size: 12
                         },
                         callback: function (value) {
-                            return value.toFixed(4) + ' s';
+                            return value.toFixed(1) + ' ms';
                         }
                     },
                     grid: {

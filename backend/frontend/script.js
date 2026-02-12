@@ -99,11 +99,11 @@ async function fetchStatistics() {
 
     // Update average waiting times
     document.getElementById('high-wait').textContent =
-      stats.avg_waiting_times.high.toFixed(3) + 's';
+      (stats.avg_waiting_times.high * 1000000).toFixed(3) + ' µs';
     document.getElementById('medium-wait').textContent =
-      stats.avg_waiting_times.medium.toFixed(3) + 's';
+      (stats.avg_waiting_times.medium * 1000000).toFixed(3) + ' µs';
     document.getElementById('low-wait').textContent =
-      stats.avg_waiting_times.low.toFixed(3) + 's';
+      (stats.avg_waiting_times.low * 1000000).toFixed(3) + ' µs';
 
     // Update recent queries with animation ONLY if new query was added
     updateRecentQueries(stats.last_executed, hasNewQuery);
